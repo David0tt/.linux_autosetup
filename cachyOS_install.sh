@@ -26,7 +26,7 @@ packages=(
     restic
 
     # General Usage
-    keepassxc blender mpv libreoffice-still texlive-meta qbittorrent zotero thunderbird thunderbird-i18n-de
+    keepassxc blender mpv libreoffice-still texlive-meta qbittorrent zotero thunderbird thunderbird-i18n-de obsidian telegram-desktop
     
     # Optional general usage
     musescore plasma-camera
