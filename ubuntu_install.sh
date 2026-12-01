@@ -351,6 +351,8 @@ sudo snap install libreoffice
 sudo snap install vlc
 sudo snap install irfanview
 
+# Obsidian
+sudo snap install obsidian --classic
 
 # VSCode
 # from https://code.visualstudio.com/docs/setup/linux

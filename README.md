@@ -175,7 +175,7 @@ There are some programs that you open very often. For these it makes sense to se
 - `ctrl+shift+alt+w` / `mod+w`: open WhatsApp Web in Firefox
 - `ctrl+y`: open YouTube in Firefox
 - `ctrl+g`: open my Calendar in Firefox
-- `ctrl+shift+alt+n`: open my notetaking / TODO document in VS Code. I find it very useful to have quick access to a scratchpad document for notetaking and current todos. 
+- `ctrl+shift+alt+n`: open Obsidian for notes and TODOs.
 
 
 ### Terminal navigation

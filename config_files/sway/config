@@ -256,7 +256,8 @@ bindsym $mod+r mode "resize"
     exec playerctld daemon
     exec ~/.config/sway/close_window_on_focus_loss.sh --daemon
 
-    exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP GNOME_KEYRING_CONTROL
+    # Start KWallet's Secret Service after D-Bus has the Wayland session environment.
+    exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP GNOME_KEYRING_CONTROL && test -x /usr/bin/ksecretd && busctl --user --timeout=10s call org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus StartServiceByName su org.kde.secretservicecompat 0 >/dev/null
 
     # PolicyKit agent required for privileged actions such as unlocking encrypted drives in Dolphin.
     exec /usr/lib/polkit-kde-authentication-agent-1
@@ -325,16 +326,8 @@ smart_borders on
 ################################################################################
 ###  Default Workspaces
 ################################################################################
+# I don't use specific default workspaces
 
-# I use the convention: 
-# $ws9: use this for firefox with all kinds of websites accessed by shortcuts (ctrl+shift+c/k/s/d/t/g)
-# $ws10: use this for VSCode TODO_Lists_VSCode (acessed via ctrl+shift+alt+n)
-# All other workspaces have no specific purpose
-
-# Keep the Notes VS Code window on WS 9
-assign [class="Code" title=".*TODO_Lists_VSCode.*"] $ws10
-# assign [app_id="code"] $ws10  # use app_id if VS Code runs as native Wayland (--ozone-platform=wayland)
-# assign [class="Code"] $ws10
 
 # Custom Float rules
 for_window [title="fzf_launcher"] floating enable, resize set 800 600, move position center
@@ -429,8 +422,8 @@ bindsym $mod+w exec ~/.config/sway/open_website_in_firefox.sh https://web.whatsa
 bindsym $mod+y exec ~/.config/sway/open_website_in_firefox.sh https://www.youtube.com/
 bindsym $mod+g exec ~/.config/sway/open_website_in_firefox.sh https://calendar.google.com/
 
-# Open VS Code Notes
-bindsym Control+Shift+Mod1+n workspace number $ws10; exec code "$HOME/Nextcloud/TODO_Lists_VSCode"
+# Open Obsidian
+bindsym Control+Shift+Mod1+n exec obsidian
 
 # Move whole workspace to different outputs (monitors)
 bindsym $mod+Mod1+Right move workspace to output right
