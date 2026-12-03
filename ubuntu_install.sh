@@ -183,6 +183,9 @@ sudo apt install -y \
 
 # KDE theme integration for Dolphin outside Plasma
 sudo apt install -y --no-install-recommends plasma-integration kde-style-breeze libkf6config-bin
+# Dolphin uses KDE's preferred terminal, independently of x-terminal-emulator.
+kwriteconfig6 --file kdeglobals --group General --key TerminalApplication alacritty
+kwriteconfig6 --file kdeglobals --group General --key TerminalService Alacritty.desktop
 
 # Back up existing configuration, then symlink configs and helpers.
 mkdir -p ~/.config
