@@ -222,7 +222,7 @@ packages=(
     grim slurp 
 
     # clipboard
-    wl-clipboard cliphist wtype
+    wl-clipboard cliphist wtype fzf
 
     j4-dmenu-desktop # Needed for st+fzf program search menu
     bc # Needed for sway_grid.sh

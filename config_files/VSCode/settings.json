@@ -202,4 +202,5 @@
   "terminal.integrated.initialHint": false,
   "security.workspace.trust.untrustedFiles": "open",
   "explorer.confirmDelete": false,
+  "terminal.integrated.defaultProfile.linux": "fish",
 }

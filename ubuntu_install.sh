@@ -234,6 +234,13 @@ sed -i -E -e "s|^([[:space:]]*exec[[:space:]]+)[^[:space:]]*/polkit-(kde\|gnome)
     -e '/^[[:space:]]*exec openrgb /d' \
     ~/.linux_autosetup/config_files/sway/config
 
+# Ubuntu's Git-installed fzf is not on Sway's PATH. Patch only the clipboard
+# bindings in the linked config; the substitution is safe to run again.
+sed -i \
+    -e '/^bindsym \$mod+v exec /s@| fzf --layout=reverse@| PATH=~/.fzf/bin:$PATH fzf --layout=reverse@' \
+    -e '/^bindsym \$mod+Shift+v exec /s@| fzf --layout=reverse@| PATH=~/.fzf/bin:$PATH fzf --layout=reverse@' \
+    ~/.linux_autosetup/config_files/sway/config
+
 clipboard_helper_dir="$HOME/.linux_autosetup/src/screenshot_clipboard"
 make -C "$clipboard_helper_dir" clean all && \
     make -C "$clipboard_helper_dir" install PREFIX="$HOME/.local"
