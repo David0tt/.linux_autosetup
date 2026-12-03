@@ -413,7 +413,7 @@ bindsym $mod+b exec firefox
 # Specific preferred workspaces can be provided with the --workspace [Num] flag.
 bindsym Control+Shift+Mod1+c exec ~/.config/sway/open_website_in_firefox.sh https://chatgpt.com/
 bindsym Control+Shift+Mod1+d exec ~/.config/sway/open_website_in_firefox.sh https://www.deepl.com
-bindsym Control+Shift+Mod1+k exec ~/.config/sway/open_website_in_firefox.sh https://keep.google.com
+bindsym Control+Shift+Mod1+k exec obsidian
 bindsym Control+Shift+Mod1+s exec ~/.config/sway/open_website_in_firefox.sh https://scholar.google.com
 bindsym Control+Shift+Mod1+t exec ~/.config/sway/open_website_in_firefox.sh https://translate.google.com
 bindsym Control+Shift+Mod1+g exec ~/.config/sway/open_website_in_firefox.sh https://github.com/
@@ -424,6 +424,7 @@ bindsym $mod+g exec ~/.config/sway/open_website_in_firefox.sh https://calendar.g
 
 # Open Obsidian
 bindsym Control+Shift+Mod1+n exec obsidian
+bindsym $mod+o exec obsidian
 
 # Move whole workspace to different outputs (monitors)
 bindsym $mod+Mod1+Right move workspace to output right

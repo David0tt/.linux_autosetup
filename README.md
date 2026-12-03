@@ -168,14 +168,13 @@ There are some programs that you open very often. For these it makes sense to se
 - `mod+b`: open browser (Firefox)
 - `ctrl+shift+alt+c`: open ChatGPT in Firefox
 - `ctrl+shift+alt+d`: open DeepL in Firefox
-- `ctrl+shift+alt+k`: open Google Keep in Firefox
+- `ctrl+shift+alt+k` / `ctrl+shift+alt+n` / `mod+o`: open Obsidian for notes and TODOs
 - `ctrl+shift+alt+s`: open Google Scholar in Firefox
 - `ctrl+shift+alt+t`: open Google Translate in Firefox
 - `ctrl+shift+alt+g`: open GitHub in Firefox
 - `ctrl+shift+alt+w` / `mod+w`: open WhatsApp Web in Firefox
 - `ctrl+y`: open YouTube in Firefox
 - `ctrl+g`: open my Calendar in Firefox
-- `ctrl+shift+alt+n`: open Obsidian for notes and TODOs.
 
 
 ### Terminal navigation
