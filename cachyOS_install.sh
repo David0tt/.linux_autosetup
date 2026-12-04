@@ -49,6 +49,9 @@ packages=(
     # screenshare
     pipewire pipewire-pulse wireplumber xdg-desktop-portal xdg-desktop-portal-wlr xdg-desktop-portal-gtk fuzzel
 
+    # screen recording
+    wf-recorder
+
     # Be careful installing any untrusted applications from the AUR!
     paru
 

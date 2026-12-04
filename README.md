@@ -115,6 +115,7 @@ Ubuntu + Gnome + i3 is the alternative system which often works better with some
 - very minimal "application launcher" using the st terminal and fzf fuzzy find
 - sway_grid.sh to automatically lay out application in a grid layout
 - screenshot hotkeys that allow pasting as image data, or as file, so they are working in both, applications or the file manager
+- screen recording on Sway with `mod+shift+r` to select a region or `mod+ctrl+shift+r` to select a monitor. Click **Stop recording** in Waybar or press either shortcut again to save the MP4 and copy it to the clipboard for pasting as a file. This is implemented as a custom python script.
 - script to automatically cycle the horizontal layout of all attached displays
 - micro as minimal text editor with support for `ctrl+shift+s` save as and `ctrl+o` open using GUI windows for file selection
 - many minor scripts for the waybar

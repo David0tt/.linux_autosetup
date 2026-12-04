@@ -56,6 +56,11 @@ box.module:hover,
     color: #888888;
 }
 
+#custom-screen-recording {
+    color: #ff7777;
+    font-weight: bold;
+}
+
 /* #pulseaudio {
     font-variant-numeric: tabular-nums;
 } */

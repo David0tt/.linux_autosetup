@@ -235,6 +235,10 @@ bindsym $mod+r mode "resize"
     # bindsym $mod+Shift+s exec grim -g "$(slurp)" - | wl-copy
     # bindsym Print exec grim - | wl-copy
 
+    # Screen recording
+    bindsym $mod+Shift+r exec python3 ~/.config/sway/screen_recording.py region
+    bindsym $mod+Control+Shift+r exec python3 ~/.config/sway/screen_recording.py output
+
 
 #
 # Autostart:

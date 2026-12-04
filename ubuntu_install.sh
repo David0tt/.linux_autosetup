@@ -179,7 +179,9 @@ sudo apt install -y \
     xdg-desktop-portal xdg-desktop-portal-wlr xdg-desktop-portal-gtk \
     dbus-user-session libnotify-bin xdg-utils \
     imagemagick fontconfig fonts-liberation fonts-font-awesome \
-    pkg-config libwayland-dev libwayland-bin wayland-protocols
+    pkg-config libwayland-dev libwayland-bin wayland-protocols \
+    gwenview \
+    wf-recorder # screen recording
 
 # KDE theme integration for Dolphin outside Plasma
 sudo apt install -y --no-install-recommends plasma-integration kde-style-breeze libkf6config-bin
@@ -355,6 +357,7 @@ python3 -m venv ~/.local/share/workspace-icon-daemon/venv
 sudo apt install firefox -y
 sudo apt install gimp -y
 sudo apt install kdenlive -y
+sudo apt install mpv -y
 sudo apt install remmina -y
 sudo apt install thunderbird -y 
 sudo snap install libreoffice
@@ -577,7 +580,9 @@ mkdir -p ~/.config/menus
 ln -s /etc/xdg/menus/gnome-applications.menu ~/.config/menus/applications.menu
 kbuildsycoca6 --noincremental
 
-
+# Set gwenview for image viewing:
+xdg-mime default org.kde.gwenview.desktop \
+  image/jpeg image/png image/webp image/gif image/bmp image/tiff
 
 ################################################################################
 ###  Post Installation TODO message

@@ -21,14 +21,15 @@
         "image#media-art",
         "custom/media-prev",
         "custom/media-play-pause",
-        "custom/media-next",
-        "mpris"
+        "custom/media-next"
+        // "mpris"
 
     ],
         "modules-right": [
+        "custom/screen-recording",
         "pulseaudio/slider",
         "pulseaudio",
-        "custom/audio-output",
+        // "custom/audio-output",
         "tray",
         // "mpd",
         // "idle_inhibitor",
@@ -49,6 +50,14 @@
         "custom/power"
     ],
     // Modules configuration
+    "custom/screen-recording": {
+        "exec": "python3 ~/.config/sway/screen_recording.py status",
+        "on-click": "python3 ~/.config/sway/screen_recording.py stop",
+        "interval": 1,
+        "return-type": "json",
+        "hide-empty-text": true,
+        "cursor": true
+    },
     "sway/workspaces": {
         "cursor": true // Hand cursor for the clickable workspace buttons.
     },
