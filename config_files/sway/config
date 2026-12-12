@@ -48,7 +48,10 @@ exec swayidle -w \
 
 ### Input configuration
 #
-input * xkb_layout "de,us"
+input type:keyboard {
+    xkb_layout "de,us"
+    xkb_variant "nodeadkeys,"
+}
 
 ### Key bindings
 #
