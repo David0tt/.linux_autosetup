@@ -396,6 +396,9 @@ ln -sfn ~/.linux_autosetup/config_files/xdg-desktop-portal-wlr/config ~/.config/
 # # -> Administration -> Enter username + pw -> Add Printer -> Select PDF printer
 # # -> Make: generic, Model: Generic CUPS-PDF Printer (no options) (en)
 
+# # Bambu Studio
+# sudo pacman -S flatpak
+# flatpak install flathub com.bambulab.BambuStudio
 
 ################################################################################
 ###  Post installation settings
