@@ -399,6 +399,8 @@ ln -sfn ~/.linux_autosetup/config_files/xdg-desktop-portal-wlr/config ~/.config/
 # # Bambu Studio
 # sudo pacman -S flatpak
 # flatpak install flathub com.bambulab.BambuStudio
+# # To fix scaling:
+# flatpak override --user --env=GDK_SCALE=1 --env=GDK_DPI_SCALE=0.8 com.bambulab.BambuStudio
 
 ################################################################################
 ###  Post installation settings
