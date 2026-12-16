@@ -59,6 +59,7 @@
         "cursor": true
     },
     "sway/workspaces": {
+        "format": "{name}",
         "cursor": true // Hand cursor for the clickable workspace buttons.
     },
     // "sway/workspaces": {
