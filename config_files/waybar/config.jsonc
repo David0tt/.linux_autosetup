@@ -23,7 +23,6 @@
         "custom/media-play-pause",
         "custom/media-next"
         // "mpris"
-
     ],
         "modules-right": [
         "custom/screen-recording",

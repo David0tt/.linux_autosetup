@@ -320,6 +320,9 @@ ln -sfn ~/.linux_autosetup/config_files/spotify-launcher/spotify-launcher ~/.loc
 # OpenAI Codex:
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 
+# Claude Code: 
+curl -fsSL https://claude.ai/install.sh | bash
+
 # Rust
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 
@@ -482,7 +485,7 @@ ln -sfn ~/.linux_autosetup/config_files/xdg-desktop-portal-wlr/config ~/.config/
 # -> name: google_drive
 # -> storage: drive
 # -> create a client id following the link
-# # After the last step it will say that verification is needed, but this can be skipped and will produce a warning in the OAuth authentication later, which can be ignored
+# After the last step it will say that verification is needed, but this can be skipped and will produce a warning in the OAuth authentication later, which can be ignored
 # Then continue through the whole setup
 # Afterwards you can test the connection using: rclone lsd google_drive:
 #
