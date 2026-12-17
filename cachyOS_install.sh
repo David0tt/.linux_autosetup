@@ -381,6 +381,9 @@ ln -sfn ~/.linux_autosetup/config_files/xdg-desktop-portal-wlr/config ~/.config/
 
 
 
+# # Syncthing
+# sudo pacman -S syncthing
+# systemctl --user enable --now syncthing.service
 
 # # RustDesk
 # sudo pacman -S paru
