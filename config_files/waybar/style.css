@@ -91,6 +91,10 @@ box.module:hover,
     padding: 0 12px;
 }
 
+#custom-brightness.unavailable {
+    color: #ffb347;
+}
+
 #custom-hdr {
     padding: 0 12px;
     font-size: 34px;

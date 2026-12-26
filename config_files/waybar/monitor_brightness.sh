@@ -5,6 +5,18 @@ set -eu
 display="${DDCUTIL_DISPLAY:-1}"
 signal=10
 
+read_brightness() {
+    local response current
+
+    # Brief output format: VCP 10 C <current_value> <max_value>
+    response=$(ddcutil --display "$display" getvcp 10 --brief 2>/dev/null) || return 1
+    [[ $response =~ ^VCP[[:blank:]]+10[[:blank:]]+C(ND)?[[:blank:]]+([0-9]{1,5})[[:blank:]]+([0-9]{1,5})[[:blank:]]*$ ]] || return 1
+    current=$(( 10#${BASH_REMATCH[2]} ))
+    max=$(( 10#${BASH_REMATCH[3]} ))
+    (( max > 0 && current <= max )) || return 1
+    pct=$(( current * 100 / max ))
+}
+
 # Helper to avoid repetitive ddcutil calls when sliding
 set_brightness() {
     # $1: percentage, $2: max_value
@@ -15,16 +27,14 @@ set_brightness() {
 
 case "${1:-status}" in
     status)
-        # Brief output format: VCP 10 CND <current_value> <max_value>
-        set -- $(ddcutil --display "$display" getvcp 10 --brief)
-        current=$4 max=$5
-        pct=$(( current * 100 / max ))
-        printf '{"text":"%s%%","tooltip":"Brightness: %s%%","percentage":%s}\n' "$pct" "$pct" "$pct"
+        if read_brightness; then
+            printf '{"text":"%s%%","tooltip":"Brightness: %s%%","percentage":%s}\n' "$pct" "$pct" "$pct"
+        else
+            printf '{"text":"⚠","alt":"unavailable","tooltip":"Monitor brightness unavailable. Could not read it over DDC/CI.","class":"unavailable"}\n'
+        fi
         ;;
     popup)
-        set -- $(ddcutil --display "$display" getvcp 10 --brief)
-        max=$5
-        pct=$(( $4 * 100 / max ))
+        read_brightness || exit 0
 
         while read -r val; do
             # Drain buffered values so we only apply the latest one.
