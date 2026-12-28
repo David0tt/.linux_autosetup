@@ -223,7 +223,8 @@ packages=(
     # i3status dex network-manager-applet brightnessctl flameshot
 
     # Screenshots
-    grim slurp 
+    grim slurp
+    tesseract tesseract-data-eng tesseract-data-deu # for OCR screenshot
 
     # clipboard
     wl-clipboard cliphist wtype fzf
@@ -233,7 +234,7 @@ packages=(
     dex # Used to automatically start programs specified in ~/.config/autostart/ and /etc/xdg/autostart/
     qt5-wayland qt6-wayland # Install wayland plugins for qt, to make e.g. keepass start using wayland, not X11/XWayland
 
-    mako # notification daemon, alternative: dunst
+    mako libnotify # notification daemon and notify-send
 
     # External monitor brightness popup slider:
     ddcutil yad

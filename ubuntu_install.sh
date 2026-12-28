@@ -175,6 +175,7 @@ sudo apt install -y \
     network-manager-gnome blueman pavucontrol playerctl \
     pipewire pipewire-pulse wireplumber power-profiles-daemon \
     grim slurp wl-clipboard cliphist wtype \
+    tesseract-ocr tesseract-ocr-eng tesseract-ocr-deu \
     jq bc dex brightnessctl ddcutil i2c-tools yad gammastep \
     dolphin pcmanfm kcalc micro fish \
     qtwayland5 qt6-wayland policykit-1-gnome \
